@@ -1,0 +1,20 @@
+{
+    "name": "user/nandanshringar",
+    "description": "this is a shop's sales management portal",
+    "type": "project",
+    "license": "Lalit Purbia",
+    "autoload": {
+        "psr-4": {
+            "User\\Nandanshringar\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Lalit Purbia"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "picqer/php-barcode-generator": "^2.4"
+    }
+}

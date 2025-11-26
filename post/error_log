@@ -1,0 +1,9 @@
+
+[14-Apr-2025 00:53:46 Asia/Kolkata] PHP Warning:  Undefined array key "mobile_no" in /home1/anilmufy/public_html/blood_donation/post/insert_donation.php on line 12
+[14-Apr-2025 00:59:19 Asia/Kolkata] PHP Warning:  Undefined array key "mobile_no" in /home1/anilmufy/public_html/blood_donation/post/insert_donation.php on line 12
+[19-Apr-2025 18:55:36 Asia/Kolkata] PHP Warning:  Undefined array key "dob" in /home1/anilmufy/public_html/blood_donation/post/edit_detail.php on line 12
+[19-Apr-2025 18:55:56 Asia/Kolkata] PHP Warning:  Undefined array key "dob" in /home1/anilmufy/public_html/blood_donation/post/edit_detail.php on line 12
+[21-Apr-2025 14:12:22 Asia/Kolkata] PHP Warning:  Undefined variable $updated in /home1/anilmufy/public_html/blood_donation/post/importproducts.php on line 90
+[21-Apr-2025 18:45:00 Asia/Kolkata] PHP Warning:  Undefined array key "user_pass" in /home1/anilmufy/public_html/blood_donation/post/sign.php on line 8
+[21-Apr-2025 18:45:55 Asia/Kolkata] PHP Warning:  Undefined array key "user_pass" in /home1/anilmufy/public_html/blood_donation/post/sign.php on line 8
+[21-Apr-2025 18:47:22 Asia/Kolkata] PHP Warning:  Undefined array key "user_pass" in /home1/anilmufy/public_html/blood_donation/post/sign.php on line 8

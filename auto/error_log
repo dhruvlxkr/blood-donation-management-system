@@ -1,0 +1,7 @@
+[09-Dec-2023 09:46:16 UTC] PHP Warning:  Undefined array key 1 in /home3/skyfaznc/public_html/theconstructionstore/auto/parsedxf.php on line 87
+[09-Dec-2023 09:46:16 UTC] PHP Fatal error:  Uncaught ValueError: Path cannot be empty in /home3/skyfaznc/public_html/theconstructionstore/auto/parsedxf.php:87
+Stack trace:
+#0 /home3/skyfaznc/public_html/theconstructionstore/auto/parsedxf.php(87): file('')
+#1 /home3/skyfaznc/public_html/theconstructionstore/auto/nyteste.php(1): require_once('/home3/skyfaznc...')
+#2 {main}
+  thrown in /home3/skyfaznc/public_html/theconstructionstore/auto/parsedxf.php on line 87

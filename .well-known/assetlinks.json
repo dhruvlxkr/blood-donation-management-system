@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.tj.qr_product",
+      "sha256_cert_fingerprints": [
+        "AD:A0:46:E2:B2:5A:A1:E8:88:1B:59:F3:84:BA:27:F8:46:3A:E7:1E:FE:2A:35:F1:8B:BA:75:A1:69:2A:33:21",
+        "05:47:52:F8:2E:53:D7:A2:5D:4B:6B:32:A1:C3:53:50:8E:68:80:F6:21:64:80:B1:42:2C:E6:6E:93:81:FF:04"
+      ]
+    }
+  }
+]

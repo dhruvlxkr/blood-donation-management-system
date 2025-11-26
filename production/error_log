@@ -1,0 +1,189 @@
+[26-Mar-2024 10:02:08 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare1'@'localhost' (using password: YES) in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:7
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(7): mysqli->__construct()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 7
+[26-Mar-2024 10:03:22 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare1'@'localhost' (using password: YES) in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:7
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(7): mysqli->__construct()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 7
+[26-Mar-2024 10:03:24 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare1'@'localhost' (using password: YES) in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:7
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(7): mysqli->__construct()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 7
+[26-Mar-2024 10:05:57 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''anilmufy_totalcare1'' at line 1 in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:15
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(15): mysqli->query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 15
+[26-Mar-2024 15:38:12 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''anilmufy_totalcare1'' at line 1 in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:31
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(31): mysqli->query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 31
+[26-Mar-2024 15:39:13 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''anilmufy_totalcare1'' at line 1 in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:31
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(31): mysqli_query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 31
+[26-Mar-2024 15:39:44 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''anilmufy_totalcare1'' at line 1 in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:31
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(31): mysqli_query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 31
+[26-Mar-2024 15:40:21 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''anilmufy_totalcare1'' at line 1 in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:26
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(26): mysqli_query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 26
+[26-Mar-2024 15:40:56 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare'@'localhost' to database 'anilmufy_totalcare1' in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:26
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(26): mysqli_query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 26
+[26-Mar-2024 10:13:58 UTC] PHP Warning:  Undefined variable $conn1 in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 9
+[26-Mar-2024 10:13:58 UTC] PHP Warning:  Attempt to read property "connect_error" on null in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 9
+[26-Mar-2024 10:13:58 UTC] PHP Warning:  Undefined variable $conn1 in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 15
+[26-Mar-2024 10:13:58 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 15
+[26-Mar-2024 10:14:13 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare'@'localhost' to database 'anilmufy_totalcare1' in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:15
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(15): mysqli->query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 15
+[26-Mar-2024 10:16:12 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare'@'localhost' to database 'my_new_database' in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:14
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(14): mysqli->query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 14
+[26-Mar-2024 10:16:14 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare'@'localhost' to database 'my_new_database' in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:14
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(14): mysqli->query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 14
+[26-Mar-2024 10:16:47 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare'@'localhost' to database 'my_new_database' in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:14
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(14): mysqli->query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 14
+[26-Mar-2024 10:17:10 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare'@'localhost' to database 'my_new_database' in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:15
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(15): mysqli->query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 15
+[26-Mar-2024 10:17:12 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare'@'localhost' to database 'my_new_database' in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:15
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(15): mysqli->query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 15
+[26-Mar-2024 10:17:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare'@'localhost' to database 'my_new_database' in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:16
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(16): mysqli->query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 16
+[26-Mar-2024 10:20:20 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare'@'localhost' (using password: YES) in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:17
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(17): mysqli->query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 17
+[26-Mar-2024 10:20:22 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare'@'localhost' (using password: YES) in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:17
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(17): mysqli->query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 17
+[26-Mar-2024 10:20:26 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare'@'localhost' (using password: YES) in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:17
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(17): mysqli->query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 17
+[26-Mar-2024 10:20:57 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare'@'localhost' (using password: YES) in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:17
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(17): mysqli->query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 17
+[26-Mar-2024 10:22:53 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare'@'localhost' (using password: YES) in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:17
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(17): mysqli->query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 17
+[26-Mar-2024 10:22:57 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare'@'localhost' (using password: YES) in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:17
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(17): mysqli->query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 17
+[26-Mar-2024 10:24:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare'@'localhost' (using password: YES) in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:17
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(17): mysqli->query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 17
+[26-Mar-2024 10:24:05 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare'@'localhost' (using password: YES) in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:17
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(17): mysqli->query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 17
+[26-Mar-2024 10:24:06 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare'@'localhost' (using password: YES) in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:17
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(17): mysqli->query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 17
+[26-Mar-2024 10:24:06 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare'@'localhost' (using password: YES) in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:17
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(17): mysqli->query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 17
+[26-Mar-2024 10:24:07 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare'@'localhost' (using password: YES) in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:17
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(17): mysqli->query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 17
+[26-Mar-2024 10:24:40 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare'@'localhost' (using password: YES) in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:17
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(17): mysqli->query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 17
+[26-Mar-2024 10:25:08 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare'@'localhost' (using password: YES) in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:17
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(17): mysqli->query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 17
+[26-Mar-2024 10:25:09 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare'@'localhost' (using password: YES) in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:17
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(17): mysqli->query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 17
+[26-Mar-2024 10:25:09 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'anilmufy_totalcare'@'localhost' (using password: YES) in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:17
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(17): mysqli->query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 17
+[26-Mar-2024 10:37:53 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'TOanilmufy_totalcare@localhost WITH GRANT OPTION' at line 1 in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php:17
+Stack trace:
+#0 /home/b6y9e8ufufs8/public_html/portal/production/createdb.php(17): mysqli->query()
+#1 {main}
+  thrown in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 17
+[26-Mar-2024 10:38:33 UTC] PHP Parse error:  Unterminated comment starting line 22 in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 22
+[26-Mar-2024 10:39:05 UTC] PHP Parse error:  Unterminated comment starting line 22 in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 22
+[26-Mar-2024 10:39:33 UTC] PHP Parse error:  Unterminated comment starting line 22 in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 22
+[26-Mar-2024 10:39:35 UTC] PHP Parse error:  Unterminated comment starting line 22 in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 22
+[26-Mar-2024 10:39:52 UTC] PHP Parse error:  Unterminated comment starting line 22 in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 22
+[26-Mar-2024 10:40:33 UTC] PHP Parse error:  Unterminated comment starting line 22 in /home/b6y9e8ufufs8/public_html/portal/production/createdb.php on line 22
+[21-Apr-2025 15:44:22 Asia/Kolkata] PHP Warning:  include(production/head.php): Failed to open stream: No such file or directory in /home1/anilmufy/public_html/blood_donation/production/userdonatlist.php on line 23
+[21-Apr-2025 15:44:22 Asia/Kolkata] PHP Warning:  include(): Failed opening 'production/head.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/anilmufy/public_html/blood_donation/production/userdonatlist.php on line 23
+[21-Apr-2025 15:44:22 Asia/Kolkata] PHP Warning:  include(production/script.php): Failed to open stream: No such file or directory in /home1/anilmufy/public_html/blood_donation/production/userdonatlist.php on line 96
+[21-Apr-2025 15:44:22 Asia/Kolkata] PHP Warning:  include(): Failed opening 'production/script.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/anilmufy/public_html/blood_donation/production/userdonatlist.php on line 96
+[21-Apr-2025 15:44:35 Asia/Kolkata] PHP Warning:  include(production/head.php): Failed to open stream: No such file or directory in /home1/anilmufy/public_html/blood_donation/production/userdonatlist.php on line 23
+[21-Apr-2025 15:44:35 Asia/Kolkata] PHP Warning:  include(): Failed opening 'production/head.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/anilmufy/public_html/blood_donation/production/userdonatlist.php on line 23
+[21-Apr-2025 15:44:35 Asia/Kolkata] PHP Warning:  include(production/script.php): Failed to open stream: No such file or directory in /home1/anilmufy/public_html/blood_donation/production/userdonatlist.php on line 96
+[21-Apr-2025 15:44:35 Asia/Kolkata] PHP Warning:  include(): Failed opening 'production/script.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/anilmufy/public_html/blood_donation/production/userdonatlist.php on line 96
+[21-Apr-2025 15:44:38 Asia/Kolkata] PHP Warning:  include(production/head.php): Failed to open stream: No such file or directory in /home1/anilmufy/public_html/blood_donation/production/userdonatlist.php on line 23
+[21-Apr-2025 15:44:38 Asia/Kolkata] PHP Warning:  include(): Failed opening 'production/head.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/anilmufy/public_html/blood_donation/production/userdonatlist.php on line 23
+[21-Apr-2025 15:44:38 Asia/Kolkata] PHP Warning:  include(production/script.php): Failed to open stream: No such file or directory in /home1/anilmufy/public_html/blood_donation/production/userdonatlist.php on line 96
+[21-Apr-2025 15:44:38 Asia/Kolkata] PHP Warning:  include(): Failed opening 'production/script.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/anilmufy/public_html/blood_donation/production/userdonatlist.php on line 96
+[21-Apr-2025 15:44:39 Asia/Kolkata] PHP Warning:  include(production/head.php): Failed to open stream: No such file or directory in /home1/anilmufy/public_html/blood_donation/production/userdonatlist.php on line 23
+[21-Apr-2025 15:44:39 Asia/Kolkata] PHP Warning:  include(): Failed opening 'production/head.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/anilmufy/public_html/blood_donation/production/userdonatlist.php on line 23
+[21-Apr-2025 15:44:39 Asia/Kolkata] PHP Warning:  include(production/script.php): Failed to open stream: No such file or directory in /home1/anilmufy/public_html/blood_donation/production/userdonatlist.php on line 96
+[21-Apr-2025 15:44:39 Asia/Kolkata] PHP Warning:  include(): Failed opening 'production/script.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/anilmufy/public_html/blood_donation/production/userdonatlist.php on line 96
